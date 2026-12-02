@@ -1,5 +1,7 @@
 
-/* Main Settings */
+@import url('https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;600;700;800&display=swap');
+
+/* General Settings */
 
 * {
     box-sizing: border-box;
@@ -7,20 +9,21 @@
 
 body {
     margin: 0;
-    padding: 80px 24px;
+    padding: 90px 24px;
     background-color: #f8fafc;
     color: #202938;
-    font-family: Arial, sans-serif;
+    font-family: 'Vazirmatn', Tahoma, sans-serif;
+    direction: rtl;
     text-align: center;
 }
 
 /* Main Title */
 
 h1 {
-    font-size: 46px;
+    font-size: 42px;
+    font-weight: 800;
     color: #243b63;
-    font-weight: 700;
-    letter-spacing: -1px;
+    margin-bottom: 30px;
     animation: fadeUp 0.9s ease both;
 }
 
@@ -28,8 +31,9 @@ h1 {
 
 h2 {
     font-size: 25px;
+    font-weight: 700;
     color: #34445d;
-    margin-top: 55px;
+    margin-top: 45px;
 }
 
 /* Paragraph */
@@ -37,9 +41,10 @@ h2 {
 p {
     color: #687386;
     font-size: 17px;
-    line-height: 1.9;
+    font-weight: 400;
+    line-height: 2.2;
     max-width: 550px;
-    margin: 20px auto 30px;
+    margin: 22px auto 32px;
 }
 
 /* Button */
@@ -47,10 +52,12 @@ p {
 button {
     background-color: #344f78;
     color: white;
-    padding: 14px 28px;
+    padding: 13px 30px;
     border: none;
     border-radius: 9px;
+    font-family: inherit;
     font-size: 15px;
+    font-weight: 600;
     cursor: pointer;
     transition: all 0.3s ease;
 }
@@ -58,9 +65,10 @@ button {
 button:hover {
     background-color: #243b63;
     transform: translateY(-3px);
+    box-shadow: 0 8px 20px rgba(36, 59, 99, 0.12);
 }
 
-/* Animation */
+/* Subtle Animation */
 
 @keyframes fadeUp {
     from {
@@ -74,7 +82,7 @@ button:hover {
     }
 }
 
-/* Mobile Design */
+/* Responsive Design */
 
 @media (max-width: 600px) {
     body {
@@ -82,10 +90,14 @@ button:hover {
     }
 
     h1 {
-        font-size: 32px;
+        font-size: 29px;
     }
 
     h2 {
-        font-size: 22px;
+        font-size: 21px;
+    }
+
+    p {
+        font-size: 15px;
     }
 }
