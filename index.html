@@ -4,25 +4,126 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-    <title>وب‌سایت شخصی من</title>
-
+    <title>دانه برنج | عطر اصالت، طعم کیفیت</title>
     <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
 
-    <h1>به وب‌سایت من خوش آمدید!</h1>
+    <header class="site-header">
+        <a href="#" class="brand">دانه برنج</a>
 
-    <h2>درباره من</h2>
+        <nav class="nav-menu">
+            <a href="#">خانه</a>
+            <a href="#products">محصولات</a>
+            <a href="#about">درباره ما</a>
+            <a href="#contact">تماس با ما</a>
+        </nav>
 
-    <p>
-        سلام! من محسن هستم.
-        به دنیای طراحی وب و برنامه‌نویسی علاقه دارم.
-        این اولین وب‌سایت من است.
-    </p>
+        <a href="#products" class="header-btn">مشاهده محصولات</a>
+    </header>
 
-    <button>بیشتر بدانید</button>
+    <main>
+
+        <section class="hero">
+            <div class="hero-text">
+                <span class="eyebrow">انتخابی برای سفره ایرانی</span>
+
+                <h1>دانه برنج</h1>
+
+                <h2>عطر اصالت، طعم کیفیت</h2>
+
+                <p>
+                    برنج ایرانی برای سفره‌های هر روز؛
+                    انتخابی ساده، باکیفیت و منصفانه.
+                </p>
+
+                <a href="#products" class="primary-btn">
+                    دیدن محصولات
+                </a>
+            </div>
+
+            <div class="hero-image">
+                <img
+                    src="https://images.unsplash.com/photo-1586201375761-83865001e31c?w=1000"
+                    alt="دانه‌های برنج"
+                >
+            </div>
+        </section>
+
+        <section class="features">
+            <div>
+                <h3>انتخاب اقتصادی</h3>
+                <p>کیفیت مطلوب با قیمت منصفانه</p>
+            </div>
+
+            <div>
+                <h3>تنوع محصول</h3>
+                <p>انتخاب از میان انواع برنج ایرانی</p>
+            </div>
+
+            <div>
+                <h3>بسته‌بندی متنوع</h3>
+                <p>متناسب با نیاز خانواده‌ها</p>
+            </div>
+        </section>
+
+        <section class="products" id="products">
+            <div class="section-heading">
+                <span>انتخاب شما</span>
+                <h2>محصولات دانه برنج</h2>
+                <p>برنج مورد نظرتان را انتخاب کنید.</p>
+            </div>
+
+            <div class="product-grid">
+
+                <article class="product-card">
+                    <div class="product-image">برنج هاشمی</div>
+                    <h3>برنج هاشمی</h3>
+                    <p>بسته‌بندی ۵ و ۱۰ کیلویی</p>
+                    <a href="#">مشاهده محصول</a>
+                </article>
+
+                <article class="product-card">
+                    <div class="product-image">برنج طارم</div>
+                    <h3>برنج طارم</h3>
+                    <p>بسته‌بندی ۵ و ۱۰ کیلویی</p>
+                    <a href="#">مشاهده محصول</a>
+                </article>
+
+                <article class="product-card">
+                    <div class="product-image">برنج صدری</div>
+                    <h3>برنج صدری</h3>
+                    <p>بسته‌بندی ۵ و ۱۰ کیلویی</p>
+                    <a href="#">مشاهده محصول</a>
+                </article>
+
+                <article class="product-card upcoming">
+                    <div class="product-image">بسته نمونه</div>
+                    <h3>برنج یک کیلویی</h3>
+                    <p>بسته نمونه برای خرید آزمایشی</p>
+                    <span>به‌زودی</span>
+                </article>
+
+            </div>
+        </section>
+
+        <section class="about" id="about">
+            <span>داستان دانه برنج</span>
+            <h2>خرید خوب، انتخابی منصفانه</h2>
+            <p>
+                دانه برنج با هدف عرضه برنج ایرانی از مناطق مختلف،
+                تلاش می‌کند انتخابی ساده و اقتصادی برای خانواده‌ها فراهم کند.
+            </p>
+        </section>
+
+    </main>
+
+    <footer id="contact">
+        <h2>دانه برنج</h2>
+        <p>عطر اصالت، طعم کیفیت</p>
+        <p>ارتباط با ما | اطلاعات تماس به‌زودی</p>
+    </footer>
 
 </body>
 </html>
