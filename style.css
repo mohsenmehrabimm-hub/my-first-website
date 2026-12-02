@@ -1,0 +1,91 @@
+
+/* Main Settings */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 80px 24px;
+    background-color: #f8fafc;
+    color: #202938;
+    font-family: Arial, sans-serif;
+    text-align: center;
+}
+
+/* Main Title */
+
+h1 {
+    font-size: 46px;
+    color: #243b63;
+    font-weight: 700;
+    letter-spacing: -1px;
+    animation: fadeUp 0.9s ease both;
+}
+
+/* Secondary Title */
+
+h2 {
+    font-size: 25px;
+    color: #34445d;
+    margin-top: 55px;
+}
+
+/* Paragraph */
+
+p {
+    color: #687386;
+    font-size: 17px;
+    line-height: 1.9;
+    max-width: 550px;
+    margin: 20px auto 30px;
+}
+
+/* Button */
+
+button {
+    background-color: #344f78;
+    color: white;
+    padding: 14px 28px;
+    border: none;
+    border-radius: 9px;
+    font-size: 15px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+button:hover {
+    background-color: #243b63;
+    transform: translateY(-3px);
+}
+
+/* Animation */
+
+@keyframes fadeUp {
+    from {
+        opacity: 0;
+        transform: translateY(15px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Mobile Design */
+
+@media (max-width: 600px) {
+    body {
+        padding: 55px 20px;
+    }
+
+    h1 {
+        font-size: 32px;
+    }
+
+    h2 {
+        font-size: 22px;
+    }
+}
